@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СПОТ — найди напарника для тренировок</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <header class="header">
+        <a class="logo" href="#top" aria-label="СПОТ"><img src="assets/logo.svg" alt="СПОТ"></a>
+        <button class="menu-button" aria-label="Открыть меню"><span></span><span></span></button>
+        <nav class="navigation">
+            <a href="#about">О нас</a>
+            <a href="#features">Описание</a>
+            <a href="#contact">Связаться с нами</a>
+            <a href="#reviews">Отзывы</a>
+        </nav>
+        <a class="header-button" href="#contact">Скачать приложение</a>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <h1>НАЙДИ ТОГО, С КЕМ<br>ЗАХОЧЕТСЯ ИДТИ В ЗАЛ</h1>
+                <p class="hero-description">Находи напарников для тренировок в удобном зале и в подходящее<br class="desktop-only"> время. Создавай заявки, откликайся и тренируйся вместе</p>
+                <a class="button" href="#contact">Найти напарника</a>
+            </div>
+        </section>
+
+        <section class="about section-white reveal" id="about">
+            <h2>ЗАЛ ОБЪЕДИНЯЕТ БОЛЬШЕ, ЧЕМ КАЖЕТСЯ</h2>
+            <p class="about-lead">Спот — это пространство для тех, кто хочет тренироваться вместе.</p>
+            <p>Мы создали сервис, который помогает находить единомышленников для занятий спортом, объединяя людей с похожими целями, удобным расписанием и общими интересами</p>
+            <p class="about-note">Больше никаких долгих поисков компании для похода в зал.<br>Просто найди своего человека</p>
+        </section>
+
+        <section class="features reveal" id="features">
+            <h2>ВСЁ ДЛЯ СОВМЕСТНОЙ ТРЕНИРОВКИ — В ОДНОМ МЕСТЕ</h2>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"></circle><path d="M24 13.5v10.5l6.5 6.5"></path></svg></div>
+                    <h3>Выбирай, когда и где</h3>
+                    <p>Указывай зал, дату и время,<br>чтобы находить людей<br>с похожим расписанием</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon"><img src="assets/user-check.svg" alt="" aria-hidden="true"></div>
+                    <h3>Находи подходящего напарника</h3>
+                    <p>Выбирай тип тренировки<br>и учитывай уровень подготовки<br>других пользователей</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon"><svg viewBox="0 0 48 48"><path d="M24 5 39 10v14c0 10-6 16-15 19C15 40 9 34 9 24V10z"></path><path d="m16 24 6 6 11-12"></path></svg></div>
+                    <h3>Не забывай о безопасности</h3>
+                    <p>Отмечай, если тебе нужна<br>страховка, и находи человека,<br>готового помочь</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact reveal" id="contact">
+            <div class="contact-photo"></div>
+            <div class="contact-card">
+                <h2>МЫ НА СВЯЗИ!</h2>
+                <p class="contact-text">Хочешь узнать больше о Споте или<br class="desktop-only"> столкнулся с трудностями? Напиши нам —<br class="desktop-only"> мы обязательно постараемся помочь</p>
+                <form id="contact-form">
+                    <input type="text" name="name" placeholder="Имя" required>
+                    <input type="email" name="email" placeholder="E-mail" required>
+                    <textarea name="message" placeholder="Текст обращения" rows="3" required></textarea>
+                    <button class="button form-button" type="submit">Отправить сообщение</button>
+                    <p class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="reviews section-white reveal" id="reviews">
+            <h2>ЧТО О НАС ГОВОРЯТ</h2>
+            <div class="reviews-window">
+                <div class="reviews-track">
+                    <article class="review-card">
+                        <div class="review-person">
+                            <img src="assets/review-alina.png" alt="Алина">
+                            <div><h3>Алина</h3><span>Новичок</span></div>
+                        </div>
+                        <p>Раньше постоянно откладывала походы в зал, потому что подруги не всегда могли составить компанию. Одной заниматься было немного некомфортно, особенно когда только начинала осваивать тренажёры. Благодаря Споту нашла девушку с похожим графиком и примерно таким же уровнем подготовки. Теперь ходим вместе, поддерживаем друг друга и даже стали заниматься регулярнее. Очень нравится, что можно заранее выбрать удобное время и зал!</p>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-person">
+                            <img src="assets/review-maxim.png" alt="Максим">
+                            <div><h3>Максим</h3><span>Занимается 2 года</span></div>
+                        </div>
+                        <p>Тренируюсь уже пару лет, но иногда хочется разнообразить занятия и найти человека, с которым можно поработать над техникой или просто провести тренировку интереснее. В Споте понравилась возможность создавать конкретные заявки и получать отклики от людей, которые планируют заниматься в то же время. Отдельный плюс — функция страховки. Теперь не приходится каждый раз искать кого-то из знакомых, если планирую тяжёлые подходы.</p>
+                    </article>
+                    <article class="review-card">
+                        <div class="review-person">
+                            <img src="assets/review-alina.png" alt="Алина">
+                            <div><h3>Алина</h3><span>Тренируется регулярно</span></div>
+                        </div>
+                        <p>Очень удобно, что можно заранее выбрать зал и время. Больше не нужно писать всем знакомым в поисках компании. Нашла людей, с которыми совпадают цели и настроение на тренировку. Теперь заниматься стало гораздо веселее!</p>
+                    </article>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-arrow prev" aria-label="Предыдущий отзыв">←</button>
+                <div class="slider-dots"></div>
+                <button class="slider-arrow next" aria-label="Следующий отзыв">→</button>
+            </div>
+        </section>
+        <section class="final-cta reveal">
+            <h2>НУ ЧТО, С КЕМ СЕГОДНЯ В ЗАЛ?</h2>
+            <p>Твой будущий напарник может искать тебя прямо сейчас.<br class="desktop-only"> Создай заявку и начни тренироваться вместе!</p>
+            <a class="button" href="#contact">Найти напарника</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo footer-logo" href="#top" aria-label="СПОТ"><img src="assets/logo.svg" alt="СПОТ"></a>
+        <small>© 2026 СПОТ</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
